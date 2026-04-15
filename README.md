@@ -1,2 +1,2 @@
 # ADK-Agent
-Repositório básico para armazenar um agente feito no google adk
+Repositório básico para armazenar um protótipo de agente
